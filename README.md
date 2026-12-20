@@ -1,5 +1,7 @@
 # Budget Bites: student food-budget planner (prototype)
 
+Demo link : https://dhruvadasaraju.github.io/budget-bites/
+
 Prototype for **Swiggy Food for Thought 2.0**. Students set a monthly food budget; the app suggests Swiggy meals that fit it, warns before overspending, rewards staying on track, and lets parents top up a food wallet.
 
 Open `index.html` in a browser. No build step, no server. State is kept in `localStorage`; use **Reset** in the sidebar to start over. Responsive: sidebar layout on desktop, bottom tabs on phones. Animations use GSAP (vendored in `js/vendor/`, standard no-charge licence) and switch off when the device asks for reduced motion. Light and dark themes: use the ☾ / ☀ button in the sidebar or on the login screen; the choice is remembered.
