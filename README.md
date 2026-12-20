@@ -1,6 +1,6 @@
 # Budget Bites: student food-budget planner (prototype)
 
-Demo link : https://dhruvadasaraju.github.io/budget-bites/
+Demo link : https://dhruvadasaraju.github.io/budget-bites/      
 
 Prototype for **Swiggy Food for Thought 2.0**. Students set a monthly food budget; the app suggests Swiggy meals that fit it, warns before overspending, rewards staying on track, and lets parents top up a food wallet.
 
