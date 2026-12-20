@@ -49,3 +49,5 @@ Open `index.html` in a browser. No build step, no server. State is kept in `loca
 - Prices change. Refresh the snapshot with the same MCP calls before a demo.
 
 The demo budget is ₹9,000 a month to match real prices near the hostel; the sample order history uses the same real dishes.
+
+
