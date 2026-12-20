@@ -46,8 +46,6 @@ Open `index.html` in a browser. No build step, no server. State is kept in `loca
 - Swiggy shows delivery fees only at checkout, so the app uses a labelled estimate from distance (₹20 up to 1.5 km, ₹30 up to 3 km, ₹40 beyond).
 - Ordering, payment and tracking are **simulated**: no cart is created and nothing is ordered on Swiggy.
 - In production, the same functions call Swiggy MCP from a backend after the student signs in to Swiggy (OAuth): `search_menu`, `search_restaurants`, `update_food_cart`, `place_food_order`, `track_food_order`.
-- Prices change. Refresh the snapshot with the same MCP calls before a demo.
+- Prices change. Refresh the snapshot with the same MCP calls before the demo.
 
 The demo budget is ₹9,000 a month to match real prices near the hostel; the sample order history uses the same real dishes.
-
-
